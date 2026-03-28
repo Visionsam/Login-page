@@ -1,0 +1,101 @@
+*{
+    padding:0;
+    margin:0;
+    font-family:sans-serif;
+}
+body{
+    display:flex;
+    background: linear-gradient(to right ,blue,skyblue);
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    background-color: aliceblue;
+    margin:9rem;
+    padding:7rem;
+    text-transform: uppercase;
+    border-radius: 2rem;
+}
+.container h1{
+    font:bold;
+    position: relative;
+    left:3rem;
+    bottom:5rem;
+    width:100px;
+    padding:1rem;
+    font-size:45px;
+    text-align: center;
+}
+.form1{
+    margin:10px;
+    padding-bottom: 5px;
+}
+.lab{
+   font-size:25px;
+   position:relative;
+   text-align:start;
+}
+input{
+    width:20rem;
+    padding:10px;
+    font-size: 20px;
+    display:flex;
+    border-radius: 5px;
+}
+button{
+    width:120px;
+    height:50px;
+    margin:10px;
+    border-radius: 10px;
+    position:relative;
+    left:6.2rem;
+    top:2rem;
+    background-color: rgb(170, 220, 240);
+    font:300;
+    font-size: 20px;
+}
+.one{
+    position:relative;
+    bottom:10px;
+}
+.two{
+    position:relative;
+    bottom:none;
+}
+.three{
+    position:relative;
+    top:10px;
+}
+.container2{
+    background-color: aliceblue;
+    margin:9rem;
+    padding:7rem;
+    text-transform: uppercase;
+    border-radius: 2rem;
+}
+.container2 h1{
+    font:bold;
+    position: relative;
+    left:3rem;
+    bottom:4rem;
+    width:100px;
+    padding:1rem;
+    font-size:45px;
+    text-align: center;
+}
+.container2 h1{
+    position: relative;
+    left:5rem;
+}
+.msg{
+    justify-content: center;
+    text-transform: uppercase;
+    font-size: 50px;
+    align-items: center;
+    position:relative;
+    top:100px;
+    }  
+.link{
+    text-decoration: none;
+    color:black;
+}
